@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software to produce measurements or results in a publication, please cite the version you used."
+title: "Arabidopsis rosette area"
+type: software
+authors:
+  - family-names: "Karpovsky"
+    given-names: "David"
+url: "https://github.com/davidkarpovsky/arabidopsis-rosette-area"

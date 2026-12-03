@@ -1,4 +1,5 @@
 # Arabidopsis leaf area | Self-contained Shiny app
+# Copyright (c) 2026 David Karpovsky. See CITATION.cff for citation information.
 # Run in RStudio: install.packages(c("shiny", "ranger", "png", "jpeg"))
 # Then open this file and click Source, or run: Rscript arabidopsis_area_app.R
 # The Guide tab documents the workflow, model, area calculation and outputs.

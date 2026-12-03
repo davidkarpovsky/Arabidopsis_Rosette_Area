@@ -114,9 +114,13 @@ The **Group comparisons** table runs two-sided Welch t-tests and applies Holm co
 - The display can downsample a preview for speed. Full-resolution classification can use substantial memory and take longer for large photos or many plants. Fast mode can change the estimated area.
 - The app saves a trained model through **Download model**. Training rectangles and live editing history are session data. For reproducible measurements, keep the original images, the fitted model, the individual CSVs with ROI coordinates, and a record of scale endpoints, reference lengths, package versions, and whether fast mode was used.
 
-## Publishing and citing a release
+## How to cite
 
-1. Create a repository under the intended GitHub account or lab organization. A private repository is useful while authorship and reuse terms are being finalized. [Create a GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository)
-2. Upload the files in this folder to the repository root and commit them. Choose a license approved by the code owners and add it as `LICENSE`. Add a `CITATION.cff` with the approved authors and software title. [Upload files](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository), [Licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository), [Citation files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files)
-3. Verify a fresh download using the two checks above. When ready for public access, publish a release with a version tag such as `v1.0.0`. Cite that tagged version in the manuscript. [Create a release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
-4. For a DOI, connect the public repository to Zenodo before publishing the release. Cite the DOI of the archived release associated with the paper. [Archive and cite with Zenodo](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
+If you use this software to generate measurements or results for a publication, please cite it in the Methods and reference list. Cite the specific version you used and include its archived release DOI when available. GitHub's **Cite this repository** provides APA and BibTeX citations from [CITATION.cff](CITATION.cff).
+
+Karpovsky, D. (n.d.). *Arabidopsis rosette area* [Computer software]. [GitHub repository](https://github.com/davidkarpovsky/arabidopsis-rosette-area).
+
+## Copyright
+
+Copyright © 2026 David Karpovsky. For permission to reuse or redistribute the source code, contact the copyright holder.
+
