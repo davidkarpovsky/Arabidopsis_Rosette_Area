@@ -118,7 +118,7 @@ The **Group comparisons** table runs two-sided Welch t-tests and applies Holm co
 
 If you use this software to generate measurements or results for a publication, please cite it in the Methods and reference list. Cite the specific version you used and include its archived release DOI when available. GitHub's **Cite this repository** provides APA and BibTeX citations from [CITATION.cff](CITATION.cff).
 
-Karpovsky, D. (n.d.). *Arabidopsis rosette area* [Computer software]. [GitHub repository](https://github.com/davidkarpovsky/arabidopsis-rosette-area).
+Karpovsky, D. (2026). *Arabidopsis rosette area* [Computer software]. [GitHub repository](https://github.com/davidkarpovsky/arabidopsis-rosette-area).
 
 ## Copyright
 
